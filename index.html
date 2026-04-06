@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Tienda de Videojuegos</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="estilos/styles.css">
+</head>
+
+<body>
+
+  <!-- ================= HEADER ================= -->
+  <header class="header">
+
+    <button class="header__menu-button" id="menuButton">
+☰
+
+</button>
+
+<aside class="side-menu" id="sideMenu">
+
+<button class="side-menu__close" id="closeMenu">✖</button>
+
+<h3>Categorías</h3>
+
+<ul>
+
+<li>
+<button class="category-filter" data-category="all">
+Todos
+</button>
+</li>
+
+<li>
+<button class="category-filter" data-category="rpg">
+RPG
+</button>
+</li>
+
+<li>
+<button class="category-filter" data-category="accion">
+Acción
+</button>
+</li>
+
+<li>
+<button class="category-filter" data-category="aventura">
+Aventura
+</button>
+</li>
+
+</ul>
+
+</aside>
+
+    
+    <h1 class="header__logo">GameStore</h1>
+
+    <a href="carrito.html" class="header__cart">
+      🛒
+      <span class="header__cart-count" id="cartCount">0</span>
+    </a>
+
+  </header>
+
+
+
+
+  <!-- ================= CONTENIDO PRINCIPAL ================= -->
+  <main class="main">
+
+    <section class="products">
+
+      <h2 class="products__title">Catálogo de Juegos</h2>
+
+      <div class="products__grid">
+
+        <!-- PRODUCTO -->
+        <article class="product-card" data-category="accion">
+            
+          <img src="imagenes/OIP.webp" alt="Cyberpunk 2077" class="product-card__image">
+
+          <h3 class="product-card__title">Cyberpunk 2077</h3>
+
+          <p class="product-card__price">$59.99</p>
+
+          <button class="product-card__button add-to-cart">
+            Agregar al carrito
+          </button>
+
+        </article>
+
+
+        <article class="product-card" data-category="rpg">
+
+          <img src="imagenes/dark soul.webp" alt="Dark Souls" class="product-card__image">
+
+          <h3 class="product-card__title">Dark Souls</h3>
+
+          <p class="product-card__price">$30</p>
+
+          <button class="product-card__button add-to-cart">
+            Agregar al carrito
+          </button>
+
+        </article>
+
+
+        <article class="product-card" data-category="rpg">
+
+          <img src="imagenes/elden ring.webp" alt="Elden Ring" class="product-card__image">
+
+          <h3 class="product-card__title">Elden Ring</h3>
+
+          <p class="product-card__price">$60</p>
+
+          <button class="product-card__button add-to-cart">
+            Agregar al carrito
+          </button>
+
+        </article>
+
+
+        <article class="product-card" data-category="accion">
+
+          <img src="imagenes/sekiro.webp" alt="Sekiro" class="product-card__image">
+
+          <h3 class="product-card__title">Sekiro</h3>
+
+          <p class="product-card__price">$59</p>
+
+          <button class="product-card__button add-to-cart">
+            Agregar al carrito
+          </button>
+
+        </article>
+
+
+        <article class="product-card" data-category="aventura">
+
+          <img src="imagenes/god of war.webp" alt="God of War" class="product-card__image">
+
+          <h3 class="product-card__title">God of War</h3>
+
+          <p class="product-card__price">$40</p>
+
+          <button class="product-card__button add-to-cart">
+            Agregar al carrito
+          </button>
+
+        </article>
+
+
+        <article class="product-card" data-category="aventura">
+
+          <img src="imagenes/stray.webp" alt="Stray" class="product-card__image">
+
+          <h3 class="product-card__title">Stray</h3>
+
+          <p class="product-card__price">$14</p>
+
+          <button class="product-card__button add-to-cart">
+            Agregar al carrito
+          </button>
+
+        </article>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+
+
+
+  <!-- ================= JAVASCRIPT ================= -->
+  <script src="js/script.js"></script>
+
+</body>
+</html>
